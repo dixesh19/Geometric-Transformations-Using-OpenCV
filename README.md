@@ -159,29 +159,29 @@ print("REG NO: 212224240037")
 ```
 ##  Output
 ### Original Image 
-<img width="662" height="511" alt="image" src="https://github.com/user-attachments/assets/c47dabba-758a-489e-8b53-ef9819b1a487" />
+<img width="620" height="413" alt="image" src="https://github.com/user-attachments/assets/2d41e272-f937-45b5-9e3d-a3977185cea8" />
 
 ### Image Translation
 
-<img width="667" height="504" alt="image" src="https://github.com/user-attachments/assets/6764c537-811d-46b8-862a-a2b25074fc89" />
+<img width="628" height="417" alt="image" src="https://github.com/user-attachments/assets/3bc50269-3898-44c5-bf9f-dfb265e2d7ef" />
 
 ### Image Scaling
 
-<img width="729" height="278" alt="image" src="https://github.com/user-attachments/assets/26772122-53ae-4efb-8077-60d8bed984e6" />
+<img width="601" height="215" alt="image" src="https://github.com/user-attachments/assets/58efcdf8-4cbf-4f43-b813-34c5e12c6e36" />
 
 
 ### Image Shearing
   
-<img width="666" height="503" alt="image" src="https://github.com/user-attachments/assets/44227e46-68bd-4206-940b-83f658c3b482" />
+<img width="630" height="408" alt="image" src="https://github.com/user-attachments/assets/45e1e2ff-1726-4380-b28e-1717e2ec387d" />
 
 
 ### Image Reflection
 
-<img width="671" height="500" alt="image" src="https://github.com/user-attachments/assets/29f11156-5e0e-4825-b438-f3306725f266" />
+<img width="613" height="423" alt="image" src="https://github.com/user-attachments/assets/bbf8606c-0d23-4d8a-8783-ab8ba89cb925" />
 
 ### Image Rotation
 
-<img width="652" height="506" alt="image" src="https://github.com/user-attachments/assets/dda58ed5-fe53-4356-8281-0b0d97e37fc9" />
+<img width="647" height="421" alt="image" src="https://github.com/user-attachments/assets/b6a9a115-1c16-4542-a753-36d969372f97" />
 
 
 ##  Result
